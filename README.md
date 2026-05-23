@@ -27,7 +27,7 @@ Here are the steps you can take to begin contributing to this project:
   
 **Fork the Repository**:
 - Go to the community page: https://github.com/Azure/Copilot-For-Security
-- Make sure you are on the master branch
+- Make sure you are on the main branch
 - Click "Fork" -> "Create a new fork"
   ![Github New Fork](https://github.com/Azure/Copilot-For-Security/blob/main/Images/CFSGithubfork.png)
   ![Create New Fork](https://github.com/Azure/Copilot-For-Security/blob/main/Images/CFSGithubforkCreate.png)
@@ -52,7 +52,7 @@ You can do this using GitHub Desktop as well by downloading it from https://desk
 
 **Create a branch**:
 - You can work with the local main branch, but it is recommended to work with a branch so if you have separate projects you are working on you can keep them isolated. 
-- First you want to sync your local repository to the upstream master (the Azure community itself – not your fork)
+- First you want to sync your local repository to the upstream main branch (the Azure community itself – not your fork)
     Run : git pull upstream main
 - You should see a list of updates that are processed or a message saying you are up to date
 - Now that you are in sync create your new branch
@@ -90,7 +90,7 @@ You can now publish this work off to your personal GitHub by clicking the icon n
 You can now review your commited changes in your GitHub going to the respective branch:
 ![Branch Selection](https://github.com/Azure/Copilot-For-Security/blob/main/Images/CFSSeeYourGithubCommittedChanges.png)
 
-If you are done with all your work and ready to submit to the main repository, then you need to do a Pull Request. This request will kick off a set of automated checks and if those pass then it goes to a board of reviewers – one of whom has to check your work and accept the request and merge it to the master branch. 
+If you are done with all your work and ready to submit to the main repository, then you need to do a Pull Request. This request will kick off a set of automated checks and if those pass then it goes to a board of reviewers – one of whom has to check your work and accept the request and merge it to the main branch. 
 
 ![Branch Selection](https://github.com/Azure/Copilot-For-Security/blob/main/Images/CFSUpdateChangestoMainRepository.png)
 
